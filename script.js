@@ -109,3 +109,4 @@ fetchMovies(); // Refresh list
 })
 .catch(error => console.error('Error deleting movie:', error));
 }
+
